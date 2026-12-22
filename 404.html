@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Orthopedia</title>
+<script>
+/* GitHub Pages shows this page for any address it has no file for, such as …/orthopedia/knee-acl.
+   The last part of that address is a chapter (or a screen such as quiz): the reader is sent to it. */
+(function () {
+  var SITE = 'https://claude.ai/artifact/Vp6M8NGodxGjcBpmz5W8Km';
+  var parts = location.pathname.split('/').filter(Boolean);
+  var name = (location.hash || '').replace(/^#/, '') || parts[parts.length - 1] || '';
+  try { name = decodeURIComponent(name); } catch (e) { name = ''; }
+  name = name.replace(/\.html?$/i, '').toLowerCase();
+  /* claude.ai's own names (#settings, #comment-…) are not the site's: those open its start */
+  if (/^(settings|sidebar|customize|upgrade|downloads)$|^comment-/.test(name)) name = '';
+  location.replace(SITE + (/^[a-z0-9-]+$/.test(name) ? '#' + name : ''));
+})();
+</script>
+<meta http-equiv="refresh" content="1; url=https://claude.ai/artifact/Vp6M8NGodxGjcBpmz5W8Km">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 16px/1.5 system-ui, sans-serif; }
+  a { font-size: 18px; }
+</style>
+</head>
+<body>
+  <p>Orthopedia로 가는 중… 넘어가지 않으면 <a href="https://claude.ai/artifact/Vp6M8NGodxGjcBpmz5W8Km">여기를 누르세요</a>.</p>
+</body>
+</html>
